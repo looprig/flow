@@ -9,10 +9,10 @@ tool (
 )
 
 require (
-	github.com/looprig/core v0.13.2
-	github.com/looprig/flow v0.4.5
-	github.com/looprig/fsstore v0.6.2
-	github.com/looprig/storage v0.9.1
+	github.com/looprig/core v0.13.4
+	github.com/looprig/flow v0.4.6
+	github.com/looprig/fsstore v0.6.4
+	github.com/looprig/storage v0.9.3
 )
 
 require (
