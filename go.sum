@@ -57,8 +57,8 @@ github.com/gorilla/websocket v1.5.3 h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aN
 github.com/gorilla/websocket v1.5.3/go.mod h1:YR8l580nyteQvAITg2hZ9XVh4b55+EU/adAjf1fMHhE=
 github.com/invopop/jsonschema v0.14.0 h1:MHQqLhvpNUZfw+hM3AZDYK7jxO8FZoQeQM77g8iyZjg=
 github.com/invopop/jsonschema v0.14.0/go.mod h1:ygm6C2EaVNMBDPpaPlnOA2pFAxBnxGjFlMZABxm9n2I=
-github.com/looprig/core v0.13.2 h1:ecxrhXSd9FL7lja5CtUF0elRdoKpiWufjsqZKRo7x08=
-github.com/looprig/core v0.13.2/go.mod h1:QOmKNPPzrjMyt8kWMVH5j6nTrQ3FPsfjKP3xKRCkQxM=
+github.com/looprig/core v0.13.4 h1:XkLVFI3GDxIdAaxW7vgotQE6bkGivoyBJPHs6OBavMQ=
+github.com/looprig/core v0.13.4/go.mod h1:UIjw3h94gVYvWrd83kTUHIb+PKlsHZ9FIawYQxCHQEw=
 github.com/onsi/ginkgo/v2 v2.32.0 h1:Hw7s2pVrQo/8Yz5N77qdnpHaoc+c6cC9WIV1Jce+J6E=
 github.com/onsi/ginkgo/v2 v2.32.0/go.mod h1:+aXOY+vzZ5mu2iI2HpTZUPmM//oQfsNFX6gU9kNcA44=
 github.com/onsi/gomega v1.42.1 h1:iN1rCUX+44NZ1Dc97MPoeFYbFR0vh8zxoxMFwKdyZ6I=

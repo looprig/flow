@@ -1,8 +1,8 @@
 module github.com/looprig/flow
 
-go 1.26.9
+go 1.26.11
 
-require github.com/looprig/core v0.13.2
+require github.com/looprig/core v0.13.4
 
 require (
 	cloud.google.com/go v0.123.0 // indirect

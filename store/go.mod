@@ -1,6 +1,6 @@
 module github.com/looprig/flow/store
 
-go 1.26.9
+go 1.26.11
 
 tool (
 	github.com/securego/gosec/v2/cmd/gosec
